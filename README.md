@@ -28,6 +28,8 @@ tools and free GPU tiers:
 - `scripts/stitch_clips.sh` — concatenate accepted clips with FFmpeg
 - `docs/workflow.md` — the full production workflow and lessons learned
 - `docs/prompt-rules.md` — prompt rules that stop plot drift in image-to-video
+- `docs/character-lock.md` — keeping one character recognizable across shots
+- `examples/shot-list-template.md` — the per-shot storyboard table we use
 
 ## Status
 
